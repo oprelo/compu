@@ -1,2 +1,2 @@
-# compu
-compu
+# Compu
+Compu: Rizz
